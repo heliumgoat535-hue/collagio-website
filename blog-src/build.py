@@ -20,10 +20,9 @@ SRC = ROOT / "blog-src" / "posts"
 OUT = ROOT / "blog"
 SITE = "https://collagioapp.com"
 
-# Empty until the listing is public (it is closed testing only, so the link would show "not found").
-# When it is public, use the listing's full address with the app's own id (.../details?id=com.collagio), and
-# never tell readers to search Google Play for "Collagio": another developer's app has the same name there.
-PLAY_URL = ""
+# The listing's full address with the app's own id. Never tell readers to search Google Play for "Collagio":
+# another developer's app has the same name there. An empty string brings back the "Coming soon" wording.
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.collagio"
 
 # Raise this with every edit of blog/blog.css, so browsers and the CDN fetch the new stylesheet.
 CSS_VERSION = 3

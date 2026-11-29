@@ -30,6 +30,8 @@
         "alternateName": "Collagio: Collage & Carousel",
         "applicationCategory": "PhotographyApplication",
         "operatingSystem": "Android 8.0 or newer",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.collagio",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.collagio",
         "description": "Photo collages and seamless Instagram carousels, made on your phone. 100+ layouts, frames, stickers, text, filters, Pop out and Remove.",
         "publisher": { "@type": "Organization", "name": "Cyberlab Automation", "email": "cyberlab.automation@gmail.com" },
         "offers": [
@@ -2265,7 +2267,7 @@
 
       <div class="nav-actions">
         <a href="#pricing" class="btn btn-pro-pill"><svg class="icon"><use href="#i-crown"/></svg> Pro</a>
-        <a href="#download" class="btn btn-obsidian btn-nav">Get the app <span class="arrow-icon" aria-hidden="true">&#8599;</span></a>
+        <a href="https://play.google.com/store/apps/details?id=com.collagio&amp;referrer=utm_source%3Dcollagioapp.com%26utm_medium%3Dhome%26utm_campaign%3Dnav" class="btn btn-obsidian btn-nav">Get the app <span class="arrow-icon" aria-hidden="true">&#8599;</span></a>
       </div>
     </div>
   </header>
@@ -2298,7 +2300,7 @@
 
           <div class="hero-ctas">
             <a href="#studio" class="btn btn-obsidian magnetic">Try a layout here <span class="arrow-icon" aria-hidden="true">&#8599;</span></a>
-            <a href="#download" class="btn btn-outline magnetic">Get it for Android</a>
+            <a href="https://play.google.com/store/apps/details?id=com.collagio&amp;referrer=utm_source%3Dcollagioapp.com%26utm_medium%3Dhome%26utm_campaign%3Dhero" class="btn btn-outline magnetic">Get it for Android</a>
           </div>
 
           <p class="canvas-hint" id="canvasHint">Move your cursor or click anywhere to ripple the antigravity field</p>
@@ -2844,9 +2846,9 @@
           <div class="liftoff-content">
             <img class="liftoff-logo" src="img/logo-mark.webp" data-fallback="logo-mark" alt="" width="72" height="72" />
             <h2>Get Collagio for Android</h2>
-            <p>Coming soon to Google Play. Needs Android 8.0 or newer.</p>
+            <p>Free on Google Play. Needs Android 8.0 or newer.</p>
             <div class="liftoff-actions">
-              <button class="btn btn-white magnetic" type="button" id="soonBtn">Coming soon to Google Play</button>
+              <a href="https://play.google.com/store/apps/details?id=com.collagio&amp;referrer=utm_source%3Dcollagioapp.com%26utm_medium%3Dhome%26utm_campaign%3Ddownload" class="btn btn-white magnetic" id="playBtn">Get it on Google Play</a>
               <a href="#studio" class="btn btn-outline-dark magnetic">Build a collage now</a>
             </div>
           </div>
@@ -4081,10 +4083,6 @@
           proNote.textContent = 'or $24.99 once, yours for good';
         }
       });
-    });
-
-    document.getElementById('soonBtn').addEventListener('click', () => {
-      showToast('Collagio is coming soon to Google Play for Android 8.0+.');
     });
 
     // Scroll reveal observer

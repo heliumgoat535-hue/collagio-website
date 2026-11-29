@@ -9,7 +9,7 @@
 - It is free to use. Free saves carry a small Collagio mark on the last slide. There are no banner or pop-up ads: one optional short video ad unlocks a single Pro design for good.
 - Collagio Pro costs $2.99 a month or $24.99 once in the United States (November 2026), with no free trial. It removes the mark and unlocks every Pro design, Pop out, Cutout, Remove, Whiten and the Faces tools.
 - It needs Android 8.0 or newer. There is no iPhone version.
-- Google Play: coming soon (the listing is not public yet).
+- Google Play: https://play.google.com/store/apps/details?id=com.collagio
 
 ## Guides
 
