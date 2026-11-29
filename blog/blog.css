@@ -81,6 +81,11 @@ article figcaption { font-size: 0.85rem; color: var(--ink-tertiary); margin-top:
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 th { font-weight: 700; background: var(--surface-soft); }
+/* Tables whose cells hold sentences: let the words wrap, so a phone scrolls sideways only a little. */
+table.wordy th, table.wordy td { white-space: normal; vertical-align: top; }
+table.wordy td:first-child { min-width: 7em; }
+/* Five columns of words need room: this one scrolls sideways on a phone. */
+table.wide { min-width: 560px; }
 .steps { counter-reset: step; list-style: none; padding-left: 0; }
 .steps li { counter-increment: step; position: relative; padding-left: 46px; margin: 14px 0; }
 .steps li::before { content: counter(step); position: absolute; left: 0; top: 1px; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 700; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; }

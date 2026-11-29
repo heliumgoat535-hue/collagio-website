@@ -1,0 +1,33 @@
+# Collagio
+
+> Collagio is an Android app by Cyberlab Automation that makes photo collages and swipeable Instagram carousels on the phone. Its package name is com.collagio.
+
+- More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio.
+- Collages hold 1 to 9 photos in more than 100 layouts. Carousels hold up to 20 slides. Saved slides are JPEGs 1080 pixels wide: 1080 x 1350 (portrait 4:5), 1080 x 1080 (square) or 1080 x 1920 (9:16).
+- It has 69 templates, among them Christmas, New Year, Birthday, Love, Travel, Everyday, four season sets and seven recap templates, and more than 1,300 stickers and emoji.
+- It works without an internet connection, has no account or login, and never uploads photos. Remove, Pop out, Whiten and the Faces tools run on the phone.
+- It is free to use. Free saves carry a small Collagio mark on the last slide. There are no banner or pop-up ads: one optional short video ad unlocks a single Pro design for good.
+- Collagio Pro costs $2.99 a month or $24.99 once in the United States (November 2026), with no free trial. It removes the mark and unlocks every Pro design, Pop out, Cutout, Remove, Whiten and the Faces tools.
+- It needs Android 8.0 or newer. There is no iPhone version.
+- Google Play: coming soon (the listing is not public yet).
+
+## Guides
+
+- [How to make a Christmas photo collage on Android](https://collagioapp.com/blog/christmas-photo-collage/): Make a Christmas photo collage on your Android phone: six ready templates, the size for Instagram and for a printed card, and ideas for the photos to use.
+- [How to make a year recap on Instagram](https://collagioapp.com/blog/instagram-year-recap/): Make a 2026 year recap for Instagram: what Instagram offers itself, seven recap templates compared, and how to build and post a recap carousel on Android.
+- [How to make a seamless Instagram carousel on Android](https://collagioapp.com/blog/seamless-instagram-carousel-android/): Make a seamless Instagram carousel on your Android phone: the right canvas size, how to place photos across slides, and how to post them in order.
+- [Instagram carousel size in 2026: dimensions and slide limits](https://collagioapp.com/blog/instagram-carousel-size/): Instagram carousel sizes for 2026: slide dimensions in pixels, the 20-slide limit, how the 3:4 profile grid crops posts, and seamless canvas sizes.
+- [How to make a photo collage on Android](https://collagioapp.com/blog/photo-collage-android/): Make a photo collage on any Android phone, Samsung and Pixel included: the built-in options, a layout app for more photos and shapes, and tips that help.
+- [An offline collage maker for Android, with no login](https://collagioapp.com/blog/offline-collage-maker-android/): Collagio is a collage maker for Android that works offline, needs no login and never uploads your photos. What runs without internet, and what it costs.
+- [How to make a heart photo collage on your phone](https://collagioapp.com/blog/heart-photo-collage/): Make a heart photo collage on your Android phone in a few minutes: which layout to pick for 2 to 9 photos, which photo goes in the heart, and ideas to try.
+- [How to make a birthday photo collage on Android](https://collagioapp.com/blog/birthday-photo-collage/): Make a birthday photo collage on your Android phone: six birthday templates, the sizes for an Instagram post or Story, and ideas for which photos to choose.
+- [Photo dump ideas for Instagram, and how to order the slides](https://collagioapp.com/blog/photo-dump-ideas/): Photo dump ideas for your next Instagram carousel, how to order up to 20 slides so people keep swiping, and how to make a monthly recap post.
+- [How to remove objects from photos on Android](https://collagioapp.com/blog/remove-objects-from-photos-android/): Remove people, wires and clutter from photos on your Android phone: the tools you may already have, how to brush or tap to remove, and tips for clean results.
+- [How to make a pop out photo effect on Android](https://collagioapp.com/blog/pop-out-photo-effect/): Make the pop out photo effect on your phone, where the subject breaks out of its frame, without Photoshop or Canva: steps, photo tips and ideas for using it.
+
+## Pages
+
+- [Home](https://collagioapp.com/): what Collagio does, with questions and answers
+- [Blog](https://collagioapp.com/blog/): every guide
+- [Privacy policy](https://collagioapp.com/privacy.html): what leaves the phone and what never does
+- [Terms of service](https://collagioapp.com/terms.html)

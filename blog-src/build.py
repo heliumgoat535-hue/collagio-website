@@ -1,4 +1,5 @@
-"""Builds the blog: blog/<slug>/index.html for every post in blog-src/posts, blog/index.html, and sitemap.xml.
+"""Builds the blog: blog/<slug>/index.html for every post in blog-src/posts, blog/index.html, sitemap.xml and
+llms.txt (the site in plain words for AI assistants).
 
 Run from anywhere: python3 -I blog-src/build.py
 
@@ -20,7 +21,28 @@ OUT = ROOT / "blog"
 SITE = "https://collagioapp.com"
 
 # Empty until the listing is public (it is closed testing only, so the link would show "not found").
+# When it is public, use the listing's full address with the app's own id (.../details?id=com.collagio), and
+# never tell readers to search Google Play for "Collagio": another developer's app has the same name there.
 PLAY_URL = ""
+
+# Raise this with every edit of blog/blog.css, so browsers and the CDN fetch the new stylesheet.
+CSS_VERSION = 3
+
+# The home page's SoftwareApplication node carries this @id (index.html).
+APP_ID = SITE + "/#app"
+
+# llms.txt: a plain summary of the site for AI assistants. Every line here is checked against the app; change a
+# line when the app changes (prices, counts, Android version), then run the build.
+LLMS_FACTS = [
+    "Collagio is an Android app by Cyberlab Automation that makes photo collages and swipeable Instagram carousels on the phone. Its package name is com.collagio.",
+    "More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio.",
+    "Collages hold 1 to 9 photos in more than 100 layouts. Carousels hold up to 20 slides. Saved slides are JPEGs 1080 pixels wide: 1080 x 1350 (portrait 4:5), 1080 x 1080 (square) or 1080 x 1920 (9:16).",
+    "It has 69 templates, among them Christmas, New Year, Birthday, Love, Travel, Everyday, four season sets and seven recap templates, and more than 1,300 stickers and emoji.",
+    "It works without an internet connection, has no account or login, and never uploads photos. Remove, Pop out, Whiten and the Faces tools run on the phone.",
+    "It is free to use. Free saves carry a small Collagio mark on the last slide. There are no banner or pop-up ads: one optional short video ad unlocks a single Pro design for good.",
+    "Collagio Pro costs $2.99 a month or $24.99 once in the United States (November 2026), with no free trial. It removes the mark and unlocks every Pro design, Pop out, Cutout, Remove, Whiten and the Faces tools.",
+    "It needs Android 8.0 or newer. There is no iPhone version.",
+]
 
 FONTS = (
     '<link rel="preconnect" href="https://fonts.googleapis.com" />\n'
@@ -125,6 +147,8 @@ def schema(post):
             "image": SITE + post["image"],
             "url": url,
             "mainEntityOfPage": url,
+            # The app itself is described once, on the home page; every guide points at that description.
+            "about": {"@id": APP_ID},
             "author": {"@type": "Organization", "name": "Collagio", "url": SITE + "/"},
             "publisher": {
                 "@type": "Organization",
@@ -181,7 +205,7 @@ def head(title, description, url, image, kind):
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {FONTS}
-  <link rel="stylesheet" href="/blog/blog.css" />"""
+  <link rel="stylesheet" href="/blog/blog.css?v={CSS_VERSION}" />"""
 
 
 def build_post(post, by_slug):
@@ -250,9 +274,28 @@ def build_index(posts):
     (OUT / "index.html").write_text(page, encoding="utf-8")
 
 
+def build_llms(posts):
+    where = f"Google Play: {PLAY_URL}" if PLAY_URL else "Google Play: coming soon (the listing is not public yet)."
+    lines = ["# Collagio", "", "> " + LLMS_FACTS[0], ""]
+    lines += [f"- {fact}" for fact in LLMS_FACTS[1:]]
+    lines += [f"- {where}", "", "## Guides", ""]
+    lines += [f"- [{p['h1']}]({SITE}/blog/{p['slug']}/): {p['description']}" for p in posts]
+    lines += [
+        "",
+        "## Pages",
+        "",
+        f"- [Home]({SITE}/): what Collagio does, with questions and answers",
+        f"- [Blog]({SITE}/blog/): every guide",
+        f"- [Privacy policy]({SITE}/privacy.html): what leaves the phone and what never does",
+        f"- [Terms of service]({SITE}/terms.html)",
+        "",
+    ]
+    (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+
+
 def build_sitemap(posts):
     rows = [
-        (f"{SITE}/", "2026-11-25"),
+        (f"{SITE}/", "2026-11-29"),
         (f"{SITE}/blog/", max(p.get("updated", p["date"]) for p in posts)),
     ]
     rows += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"])) for p in posts]
@@ -275,7 +318,8 @@ def main():
         build_post(p, by_slug)
     build_index(posts)
     build_sitemap(posts)
-    print(f"built {len(posts)} posts, the blog index and sitemap.xml")
+    build_llms(posts)
+    print(f"built {len(posts)} posts, the blog index, sitemap.xml and llms.txt")
 
 
 if __name__ == "__main__":
