@@ -299,7 +299,7 @@ def build_sitemap(posts):
         (f"{SITE}/blog/", max(p.get("updated", p["date"]) for p in posts)),
     ]
     rows += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"])) for p in posts]
-    rows += [(f"{SITE}/privacy.html", "2026-11-13"), (f"{SITE}/terms.html", "2026-11-12")]
+    rows += [(f"{SITE}/privacy.html", "2026-11-29"), (f"{SITE}/terms.html", "2026-11-12")]
     body = "\n".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in rows)
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n',
