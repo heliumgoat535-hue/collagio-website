@@ -34,7 +34,7 @@ APP_ID = SITE + "/#app"
 # line when the app changes (prices, counts, Android version), then run the build.
 LLMS_FACTS = [
     "Collagio is an Android app by Cyberlab Automation that makes photo collages and swipeable Instagram carousels on the phone. Its package name is com.collagio.",
-    "More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio.",
+    "More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio, listed on Google Play as \"Collagio: Photo Collage Maker\" by Cyberlab Automation.",
     "Collages hold 1 to 9 photos in more than 100 layouts. Carousels hold up to 20 slides. Saved slides are JPEGs 1080 pixels wide: 1080 x 1350 (portrait 4:5), 1080 x 1080 (square) or 1080 x 1920 (9:16).",
     "It has 69 templates, among them Christmas, New Year, Birthday, Love, Travel, Everyday, four season sets and seven recap templates, and more than 1,300 stickers and emoji.",
     "It works without an internet connection, has no account or login, and never uploads photos. Remove, Pop out, Whiten and the Faces tools run on the phone.",

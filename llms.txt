@@ -2,7 +2,7 @@
 
 > Collagio is an Android app by Cyberlab Automation that makes photo collages and swipeable Instagram carousels on the phone. Its package name is com.collagio.
 
-- More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio.
+- More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio, listed on Google Play as "Collagio: Photo Collage Maker" by Cyberlab Automation.
 - Collages hold 1 to 9 photos in more than 100 layouts. Carousels hold up to 20 slides. Saved slides are JPEGs 1080 pixels wide: 1080 x 1350 (portrait 4:5), 1080 x 1080 (square) or 1080 x 1920 (9:16).
 - It has 69 templates, among them Christmas, New Year, Birthday, Love, Travel, Everyday, four season sets and seven recap templates, and more than 1,300 stickers and emoji.
 - It works without an internet connection, has no account or login, and never uploads photos. Remove, Pop out, Whiten and the Faces tools run on the phone.
@@ -15,10 +15,15 @@
 
 - [How to make a Christmas photo collage on Android](https://collagioapp.com/blog/christmas-photo-collage/): Make a Christmas photo collage on your Android phone: six ready templates, the size for Instagram and for a printed card, and ideas for the photos to use.
 - [How to make a year recap on Instagram](https://collagioapp.com/blog/instagram-year-recap/): Make a 2026 year recap for Instagram: what Instagram offers itself, seven recap templates compared, and how to build and post a recap carousel on Android.
+- [The best collage maker apps for Android, compared](https://collagioapp.com/blog/best-collage-maker-apps-android/): Eleven collage maker apps for Android compared by what Google Play shows for each: downloads, rating, ads and purchases. Plus how to pick the right one.
 - [How to make a seamless Instagram carousel on Android](https://collagioapp.com/blog/seamless-instagram-carousel-android/): Make a seamless Instagram carousel on your Android phone: the right canvas size, how to place photos across slides, and how to post them in order.
 - [Instagram carousel size in 2026: dimensions and slide limits](https://collagioapp.com/blog/instagram-carousel-size/): Instagram carousel sizes for 2026: slide dimensions in pixels, the 20-slide limit, how the 3:4 profile grid crops posts, and seamless canvas sizes.
+- [How to make a collage on an Instagram Story](https://collagioapp.com/blog/instagram-story-collage/): Three ways to put several photos in one Instagram Story on Android: the Layout tool, photo stickers, or a ready-made 9:16 collage. Steps for each one.
 - [How to make a photo collage on Android](https://collagioapp.com/blog/photo-collage-android/): Make a photo collage on any Android phone, Samsung and Pixel included: the built-in options, a layout app for more photos and shapes, and tips that help.
+- [How to put two pictures side by side on Android](https://collagioapp.com/blog/two-photos-side-by-side-android/): Put two photos side by side on any Android phone: the quick way in Google Photos or Samsung Gallery, and a way with borders, labels and Instagram sizes.
 - [An offline collage maker for Android, with no login](https://collagioapp.com/blog/offline-collage-maker-android/): Collagio is a collage maker for Android that works offline, needs no login and never uploads your photos. What runs without internet, and what it costs.
+- [A collage maker without a watermark: the free options on Android](https://collagioapp.com/blog/collage-maker-without-watermark/): Which collage makers on Android add no watermark, how to check an app before you spend an hour in it, and exactly where Collagio puts its mark on free saves.
+- [A collage app with no subscription: use it free, or pay once](https://collagioapp.com/blog/collage-app-no-subscription/): Collagio is a collage app for Android you can use free with no subscription. Its Pro upgrade can be bought once for $24.99. What is free, and what Pro adds.
 - [How to make a heart photo collage on your phone](https://collagioapp.com/blog/heart-photo-collage/): Make a heart photo collage on your Android phone in a few minutes: which layout to pick for 2 to 9 photos, which photo goes in the heart, and ideas to try.
 - [How to make a birthday photo collage on Android](https://collagioapp.com/blog/birthday-photo-collage/): Make a birthday photo collage on your Android phone: six birthday templates, the sizes for an Instagram post or Story, and ideas for which photos to choose.
 - [Photo dump ideas for Instagram, and how to order the slides](https://collagioapp.com/blog/photo-dump-ideas/): Photo dump ideas for your next Instagram carousel, how to order up to 20 slides so people keep swiping, and how to make a monthly recap post.
