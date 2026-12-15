@@ -127,6 +127,14 @@ def nice_date(iso):
     return f"{months[int(mo) - 1]} {int(d)}, {y}"
 
 
+def updated_note(post):
+    """The visible 'Updated' date, shown only when a post was changed after it went out."""
+    updated = post.get("updated")
+    if not updated or updated == post["date"]:
+        return ""
+    return f' &middot; Updated <time datetime="{updated}">{nice_date(updated)}</time>'
+
+
 def faq_html(faq):
     if not faq:
         return ""
@@ -229,7 +237,7 @@ def build_post(post, by_slug):
   <header class="post-head">
     <h1>{html.escape(post['h1'])}</h1>
     <p class="lede">{html.escape(post['lede'])}</p>
-    <p class="meta">By the Collagio team &middot; <time datetime="{post['date']}">{nice_date(post['date'])}</time></p>
+    <p class="meta">By the Collagio team &middot; <time datetime="{post['date']}">{nice_date(post['date'])}</time>{updated_note(post)}</p>
   </header>
   <div class="hero-img"><img src="{post['image']}" alt="{html.escape(post['image_alt'])}" width="1014" height="687" /></div>
   <article>
