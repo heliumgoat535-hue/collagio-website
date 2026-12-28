@@ -46,7 +46,7 @@
         "mainEntity": [
           { "@type": "Question", "name": "Is Collagio free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can make and save as many collages and carousels as you like for free. Free saves carry a small Collagio mark, and you can unlock any Pro design for good by watching a short ad. Collagio Pro removes the mark and unlocks every Pro-badged item, Pop out and Remove for $2.99 a month or $24.99 once." } },
           { "@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your photos and projects stay on your phone. Pop out and Remove run on the phone too. There is no account and no sign-in." } },
-          { "@type": "Question", "name": "What size are the saved slides?", "acceptedAnswer": { "@type": "Answer", "text": "Slides save as full-quality JPEGs, 1080 pixels wide: 1080 x 1350 for portrait, 1080 x 1080 for square and 1080 x 1920 for stories. Those are the sizes Instagram posts at." } },
+          { "@type": "Question", "name": "What size are the saved slides?", "acceptedAnswer": { "@type": "Answer", "text": "Carousel slides save as full-quality JPEGs of 1080 x 1350 pixels, which is portrait 4:5. Single collages save at 1080 x 1350 for portrait, 1080 x 1080 for square or 1080 x 1920 for stories." } },
           { "@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": { "@type": "Answer", "text": "No. The free version is the trial, so nothing starts charging you later. Pro is a monthly plan you can cancel in Google Play, or a one-time purchase." } },
           { "@type": "Question", "name": "Is Collagio on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Not at the moment. Collagio is an Android app and needs Android 8.0 or newer." } }
         ]
@@ -1638,8 +1638,6 @@
       background-position-y: center;
       transition: aspect-ratio 0.3s ease;
     }
-    .carousel-demo[data-ratio="square"] .carousel-slide { aspect-ratio: 1 / 1; }
-    .carousel-demo[data-ratio="story"] .carousel-slide { aspect-ratio: 9 / 14; }
     .carousel-slide + .carousel-slide { border-left: 2px dashed rgba(255, 255, 255, 0.75); }
 
     .stage-caption-bar {
@@ -2439,7 +2437,7 @@
           <button class="orb-tool active" type="button" data-title="Heart &amp; Shape Cut-outs" data-desc="Drop photos into hearts, arches, diagonals and curves for 1 to 9 shots." data-action="studio:heart" aria-label="Heart cut-outs">
             <svg class="icon"><use href="#i-heart"/></svg>
           </button>
-          <button class="orb-tool" type="button" data-title="Seamless Instagram Carousels" data-desc="Span one photo smoothly across up to 20 swipeable 4:5, square, or story slides." data-action="studio:carousel" aria-label="Seamless Carousels">
+          <button class="orb-tool" type="button" data-title="Seamless Instagram Carousels" data-desc="Span one photo smoothly across up to 20 swipeable slides in portrait 4:5." data-action="studio:carousel" aria-label="Seamless Carousels">
             <svg class="icon"><use href="#i-carousel"/></svg>
           </button>
           <button class="orb-tool" type="button" data-title="100+ Resizable Grids" data-desc="Pick up to 9 photos at once and drag borders to resize any cell effortlessly." data-action="studio:grid4" aria-label="Resizable Grids">
@@ -2599,7 +2597,7 @@
             <button class="chapter-btn active" type="button" data-chapter="0" role="tab" aria-selected="true">
               <div class="chapter-meta"><span class="chapter-num">01</span><span class="chapter-tag">Carousel</span></div>
               <h3>Seamless Instagram carousels</h3>
-              <p>Build swipeable posts of up to 20 slides in portrait (4:5), square or story size. One photo runs cleanly across slides, and every slide saves to your gallery in order.</p>
+              <p>Build swipeable posts of up to 20 slides in portrait 4:5, 1080 x 1350 pixels each. One photo runs cleanly across slides, and every slide saves to your gallery in order.</p>
             </button>
 
             <button class="chapter-btn" type="button" data-chapter="1" role="tab" aria-selected="false">
@@ -2632,15 +2630,11 @@
             <div class="stage-view active" data-stage="0">
               <div class="stage-topbar">
                 <span class="stage-title">Drag or scroll sideways across slides</span>
-                <div class="seg-control" id="ratioSwitch" role="group" aria-label="Carousel aspect ratio">
-                  <button class="seg-btn active" type="button" data-ratio="portrait" data-dim="1080 × 1350 px">4:5 Portrait</button>
-                  <button class="seg-btn" type="button" data-ratio="square" data-dim="1080 × 1080 px">1:1 Square</button>
-                  <button class="seg-btn" type="button" data-ratio="story" data-dim="1080 × 1920 px">9:16 Story</button>
-                </div>
+                <span class="mono" style="font-size:0.75rem; color:var(--ink-tertiary);">4:5 PORTRAIT</span>
               </div>
 
               <div class="carousel-demo-wrap">
-                <div class="carousel-demo" id="featureCarousel" data-ratio="portrait" aria-label="One beach photo split across four slides">
+                <div class="carousel-demo" id="featureCarousel" aria-label="One beach photo split across four slides">
                   <div class="carousel-slide" style="background-position-x: 0%"><span class="slide-num">1 / 4</span></div>
                   <div class="carousel-slide" style="background-position-x: 33.333%"><span class="slide-num">2 / 4</span></div>
                   <div class="carousel-slide" style="background-position-x: 66.667%"><span class="slide-num">3 / 4</span></div>
@@ -2648,7 +2642,7 @@
                 </div>
                 <div class="stage-caption-bar">
                   <span>Export resolution</span>
-                  <strong class="mono" id="ratioDim">1080 × 1350 px</strong>
+                  <strong class="mono">1080 × 1350 px</strong>
                 </div>
               </div>
 
@@ -2878,7 +2872,7 @@
           </details>
           <details>
             <summary>What size are the saved slides? <span class="faq-plus" aria-hidden="true">+</span></summary>
-            <p>Slides save as full-quality JPEGs, 1080 pixels wide: 1080 x 1350 for portrait, 1080 x 1080 for square and 1080 x 1920 for stories. Those are the sizes Instagram posts at.</p>
+            <p>Carousel slides save as full-quality JPEGs of 1080 x 1350 pixels, which is portrait 4:5. Single collages save at 1080 x 1350 for portrait, 1080 x 1080 for square or 1080 x 1920 for stories.</p>
           </details>
           <details>
             <summary>Is there a free trial? <span class="faq-plus" aria-hidden="true">+</span></summary>
@@ -3921,16 +3915,6 @@
           b.setAttribute('aria-selected', String(j === i));
         });
         stageViews.forEach((v, j) => v.classList.toggle('active', j === i));
-      });
-    });
-
-    // Carousel aspect ratio switcher
-    document.querySelectorAll('#ratioSwitch .seg-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('#ratioSwitch .seg-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        document.getElementById('featureCarousel').dataset.ratio = btn.dataset.ratio;
-        document.getElementById('ratioDim').textContent = btn.dataset.dim;
       });
     });
 

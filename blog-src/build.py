@@ -35,7 +35,7 @@ APP_ID = SITE + "/#app"
 LLMS_FACTS = [
     "Collagio is an Android app by Cyberlab Automation that makes photo collages and swipeable Instagram carousels on the phone. Its package name is com.collagio.",
     "More than one app uses the name Collagio in app stores. This site is about the Android app with the package name com.collagio, listed on Google Play as \"Collagio: Photo Collage Maker\" by Cyberlab Automation.",
-    "Collages hold 1 to 9 photos in more than 100 layouts. Carousels hold up to 20 slides. Saved slides are JPEGs 1080 pixels wide: 1080 x 1350 (portrait 4:5), 1080 x 1080 (square) or 1080 x 1920 (9:16).",
+    "Collages hold 1 to 9 photos in more than 100 layouts. Carousels hold up to 20 slides. Carousel slides save as JPEGs of 1080 x 1350 pixels (portrait 4:5). Single collages save at 1080 x 1350, 1080 x 1080 (square) or 1080 x 1920 (9:16).",
     "It has 69 templates, among them Christmas, New Year, Birthday, Love, Travel, Everyday, four season sets and seven recap templates, and more than 1,300 stickers and emoji.",
     "It works without an internet connection, has no account or login, and never uploads photos. Remove, Pop out, Whiten and the Faces tools run on the phone.",
     "It is free to use. Free saves carry a small Collagio mark on the last slide. There are no banner or pop-up ads: one optional short video ad unlocks a single Pro design for good.",
@@ -302,7 +302,7 @@ def build_llms(posts):
 
 def build_sitemap(posts):
     rows = [
-        (f"{SITE}/", "2026-11-29"),
+        (f"{SITE}/", "2026-12-28"),
         (f"{SITE}/blog/", max(p.get("updated", p["date"]) for p in posts)),
     ]
     rows += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"])) for p in posts]
